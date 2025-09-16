@@ -1,16 +1,13 @@
-## Hi there 👋
+## Opa! Eu sou a Nath
 
-<!--
-**nsantosdo/nsantosdo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Bem-vindo(a) ao meu universo dev ✨☁️🔗
 
-Here are some ideas to get you started:
+Espero que aqui seja útil (ou pelo menos curioso) pra você também!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Áreas de Interesse:
+
+🔗Cloud  🔗Cibersegurança 
+
+## Minhas Redes:
+
+Linkedin  Lattes
